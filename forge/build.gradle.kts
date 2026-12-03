@@ -30,10 +30,25 @@ configurations {
     }
 }
 
+sourceSets {
+    main {
+        resources.srcDir(project(":common").file("src/main/generated/resources"))
+    }
+}
+
 dependencies {
     /* -- Core Dependencies -- */
     "forge"("net.minecraftforge:forge:${rootProject.extra["forge_version"]}")
     modImplementation("dev.architectury:architectury-forge:${rootProject.extra["architectury_api_version"]}")
+
+    /* -- Mod Dependencies -- */
+    modRuntimeOnly("dev.isxander:yet-another-config-lib:${rootProject.extra["yacl_version"]}+${rootProject.extra["minecraft_version"]}-forge") {
+        isTransitive = false
+    }
+
+    /* -- Dependencies -- */
+    // Needed by YACL. Forge will crash at launch without this.
+    forgeRuntimeLibrary("org.quiltmc.parsers:gson:${rootProject.extra["qulitmc_parsers_version"]}")
 
     add("common", project(mapOf("path" to ":common", "configuration" to "namedElements")))
     add("shadowBundle", project(mapOf("path" to ":common", "configuration" to "transformProductionForge")))

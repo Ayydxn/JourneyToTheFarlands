@@ -25,6 +25,13 @@ configurations {
     }
 }
 
+fabricApi {
+    configureDataGeneration() {
+        outputDirectory = project(":common").file("src/main/generated/resources")
+        client = true
+    }
+}
+
 dependencies {
     /* -- Core Dependencies -- */
     modImplementation("net.fabricmc:fabric-loader:${rootProject.extra["fabric_loader_version"]}")
@@ -33,6 +40,8 @@ dependencies {
 
     /* -- Mod Dependencies -- */
     modImplementation("com.terraformersmc:modmenu:${rootProject.extra["modmenu_version"]}")
+
+    modRuntimeOnly("dev.isxander:yet-another-config-lib:${rootProject.extra["yacl_version"]}+${rootProject.extra["minecraft_version"]}-fabric")
 
     add("common", project(mapOf("path" to ":common", "configuration" to "namedElements")))
     add("shadowBundle", project(mapOf("path" to ":common", "configuration" to "transformProductionFabric")))

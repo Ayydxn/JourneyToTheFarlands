@@ -56,8 +56,24 @@ subprojects {
         // See https://docs.gradle.org/current/userguide/declaring_repositories.html
         // for more information about repositories.
 
+        maven("https://maven.parchmentmc.org") {
+            name = "ParchmentMC"
+        }
+
+        maven("https://maven.isxander.dev/releases") {
+            name = "Xander Maven"
+        }
+
         maven("https://maven.terraformersmc.com/") {
             name = "Terraformers"
+        }
+
+        maven("https://maven.quiltmc.org/repository/release") {
+            name = "Quilt"
+        }
+
+        maven("https://oss.sonatype.org/content/repositories/snapshots") {
+            name = "Sonatype"
         }
     }
 

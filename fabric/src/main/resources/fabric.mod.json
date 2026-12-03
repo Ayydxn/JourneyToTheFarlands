@@ -17,6 +17,12 @@
   "entrypoints": {
     "main": [
       "me.ayydxn.journeytothefarlands.fabric.JourneyToTheFarlandsFabricMod"
+    ],
+    "fabric-datagen": [
+      "me.ayydxn.journeytothefarlands.fabric.datagen.JourneyToTheFarlandsDataGenerator"
+    ],
+    "modmenu": [
+      "me.ayydxn.journeytothefarlands.fabric.JourneyToTheFarlandsModMenuEntrypoint"
     ]
   },
   "mixins": [
