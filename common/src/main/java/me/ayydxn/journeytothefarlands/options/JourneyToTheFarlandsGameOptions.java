@@ -24,6 +24,9 @@ public final class JourneyToTheFarlandsGameOptions
     @SerialEntry
     public ServerSettings serverSettings = new ServerSettings();
 
+    @SerialEntry
+    public JourneyToTheFarlandsWorldSettings worldDefaults = new JourneyToTheFarlandsWorldSettings();
+
     public static JourneyToTheFarlandsGameOptions defaults()
     {
         return CONFIG_CLASS_HANDLER.defaults();

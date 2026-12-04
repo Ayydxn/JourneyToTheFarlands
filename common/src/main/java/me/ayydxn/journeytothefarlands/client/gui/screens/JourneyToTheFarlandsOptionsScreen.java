@@ -8,6 +8,7 @@ import me.ayydxn.journeytothefarlands.options.GameOptionsCategory;
 import me.ayydxn.journeytothefarlands.options.JourneyToTheFarlandsGameOptions;
 import me.ayydxn.journeytothefarlands.options.categories.ClientSettingsCategory;
 import me.ayydxn.journeytothefarlands.options.categories.ServerSettingsCategory;
+import me.ayydxn.journeytothefarlands.options.categories.WorldDefaultsCategory;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
@@ -19,7 +20,8 @@ public class JourneyToTheFarlandsOptionsScreen
 {
     private final List<GameOptionsCategory> optionsCategories = Lists.newArrayList(
             new ClientSettingsCategory(),
-            new ServerSettingsCategory()
+            new ServerSettingsCategory(),
+            new WorldDefaultsCategory()
     );
 
     private final JourneyToTheFarlandsGameOptions gameOptions;

@@ -13,6 +13,34 @@ public final class EnglishLanguageTranslationProvider extends FabricLanguageProv
     @Override
     public void generateTranslations(TranslationBuilder translationBuilder)
     {
+        /* -- Create World Tab -- */
+        translationBuilder.add("journey-to-the-farlands.gui.createWorld.tab", "Farlands");
+
+        translationBuilder.add("journey-to-the-farlands.options.world.noiseTarget", "Noise Target");
+        translationBuilder.add("journey-to-the-farlands.options.world.noiseTarget.description", "Chooses which part of terrain generation breaks down in the Farlands. This cannot be changed after the world is created.\n\nBlended Noise affects the shape of the terrain itself, creating the classic towering walls and shredded landscapes while biomes stay recognizable.\n\nNormal Noise affects the systems that decide biomes, caves, aquifers, and surface layers, which gives more chaotic and unfamiliar results.\n\nNormal Noise always uses Accelerated mode.");
+        translationBuilder.add("journey-to-the-farlands.options.world.noiseTarget.value.blended_noise", "Blended Noise");
+        translationBuilder.add("journey-to-the-farlands.options.world.noiseTarget.value.normal_noise", "Normal Noise");
+
+        translationBuilder.add("journey-to-the-farlands.options.world.mode", "Mode");
+        translationBuilder.add("journey-to-the-farlands.options.world.mode.description", "Determines where the Farlands begin. This cannot be changed after the world is created.\n\nAuthentic lets the terrain break down naturally, with no artificial distance. For classic terrain, this happens roughly 12.5 million blocks from the origin.\n\nAccelerated starts the Farlands at the distance you choose below, so you don't have to travel millions of blocks to see them.");
+        translationBuilder.add("journey-to-the-farlands.options.world.mode.value.authentic", "Authentic");
+        translationBuilder.add("journey-to-the-farlands.options.world.mode.value.accelerated", "Accelerated");
+
+        translationBuilder.add("journey-to-the-farlands.options.world.farlandsStartCoordinate", "Farlands Start Distance (Blocks)");
+        translationBuilder.add("journey-to-the-farlands.options.world.farlandsStartCoordinate.description", "How far from the world origin, in blocks, the Farlands begin when using Accelerated mode.\n\nSmaller values let you reach them quickly, while larger values keep them further away.\n\nThis has no effect in Authentic mode, and it cannot be changed after the world is created.");
+
+        translationBuilder.add("journey-to-the-farlands.options.world.overworldEnabled", "Overworld Farlands");
+        translationBuilder.add("journey-to-the-farlands.options.world.overworldEnabled.description", "Controls whether the Farlands can generate in the Overworld.\n\nA dimension with this disabled generates exactly like vanilla. This cannot be changed after the world is created.");
+        translationBuilder.add("journey-to-the-farlands.options.world.netherEnabled", "Nether Farlands");
+        translationBuilder.add("journey-to-the-farlands.options.world.netherEnabled.description", "Controls whether the Farlands can generate in the Nether.\n\nA dimension with this disabled generates exactly like vanilla. This cannot be changed after the world is created.");
+        translationBuilder.add("journey-to-the-farlands.options.world.endEnabled", "End Farlands");
+        translationBuilder.add("journey-to-the-farlands.options.world.endEnabled.description", "Controls whether the Farlands can generate in the End.\n\nA dimension with this disabled generates exactly like vanilla. This cannot be changed after the world is created.");
+
+        translationBuilder.add("journey-to-the-farlands.options.world.generateStructures", "Structures");
+        translationBuilder.add("journey-to-the-farlands.options.world.generateStructures.description", "If enabled, structures can generate inside the Farlands.\n\nThis cannot be changed after the world is created.");
+        translationBuilder.add("journey-to-the-farlands.options.world.generateAnomalies", "Anomalies");
+        translationBuilder.add("journey-to-the-farlands.options.world.generateAnomalies.description", "If enabled, anomaly locations such as gravity pockets are placed in the Farlands when the world generates. If disabled, this world has none of them.\n\nThis cannot be changed after the world is created.");
+
         /* -- Game Options -- */
         translationBuilder.add("journey-to-the-farlands.options.category.client", "Client Settings");
         translationBuilder.add("journey-to-the-farlands.options.client.visuals", "Visuals");
@@ -52,5 +80,11 @@ public final class EnglishLanguageTranslationProvider extends FabricLanguageProv
         translationBuilder.add("journey-to-the-farlands.options.server.redstoneJitterMaxTicks.description", "The largest number of game ticks a redstone signal can be shifted by, early or late.");
         translationBuilder.add("journey-to-the-farlands.options.server.redstoneJitterMaxTicks.value.single", "%d Tick");
         translationBuilder.add("journey-to-the-farlands.options.server.redstoneJitterMaxTicks.value.multiple", "%d Ticks");
+
+        translationBuilder.add("journey-to-the-farlands.options.category.worldDefaults", "New World Defaults");
+        translationBuilder.add("journey-to-the-farlands.options.category.worldDefaults.tooltip", "These are the starting values for the Farlands settings on the Create World screen.\n\nThey only affect worlds created after you change them. Each world keeps its own settings, so existing worlds are never affected.");
+        translationBuilder.add("journey-to-the-farlands.options.world.generation", "Generation");
+        translationBuilder.add("journey-to-the-farlands.options.world.dimensions", "Dimensions");
+        translationBuilder.add("journey-to-the-farlands.options.world.content", "Content");
     }
 }
